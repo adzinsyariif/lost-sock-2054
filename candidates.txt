@@ -1,0 +1,28 @@
+Funniest Lost Sock Status Update - candidate lines (max 120 chars each)
+Judge criteria: (1) status update in a lost sock's voice, funniest wins;
+(2) real laugh, punchline in the last few words; (3) clear inevitable premise;
+(4) sounds like a sock - small, domestic, a little anxious about the dryer;
+(5) feels new, twists the obvious dryer / missing-partner material.
+
+1. [103 chars] Update: I'm not lost. I'm in the washing machine seal. We have a society here. Our mayor is a hair tie.
+   <- PICKED. Socks really do vanish into the washer seal, so the premise is
+      inevitable; the sock found a whole small society instead of the usual
+      dryer/partner lament, and the punchline ("hair tie") lands last.
+2. [114 chars] Day 6 in the crisper: me, a lemon, and one grape. The grape says the dryer is a myth. I'm starting to believe him.
+   Runner-up: twists the dryer into a conspiracy theory, weary voice.
+3. [113 chars] Status: stuck to a sweater by static for 3 days. We're dating now. It's clingy. Send fabric softener, not rescue.
+   Static cling is sock-true, but "dating" reads human-costume.
+4. [109 chars] Day 12 as the dog's favorite chew toy. I used to have a toe seam. I used to have dignity. Send a lint roller.
+   Sock-specific details (toe seam, lint roller); premise less inevitable.
+5. [113 chars] Update from the fitted sheet: we were folded together in 2022. This isn't lost. This is a long-term relationship.
+   Fitted-sheet trap is real; joke is softer.
+6. [107 chars] Status: I'm inside a sneaker. Not on a foot. Inside it. The laces are tied. This is a storage solution now.
+7. [110 chars] Day 3 in the laundry basket on the stairs. Stepped on twice. Both times: 'oh, there you are.' I am still here.
+8. [115 chars] Update: promoted to Christmas stocking. I hold candy for a living now. My partner still works feet. We don't speak.
+   Uses the missing-partner material the judge wants twisted, not repeated.
+9. [105 chars] Status: living in a pillowcase. It's dark, it's soft, and the pillow won't stop gossiping about the head.
+10. [111 chars] Day 9 wedged in the car seat crack. I know everyone's secrets now. If I had a mouth, three marriages would end.
+    Funny, but sounds like a person, not a sock.
+11. [111 chars] Update: I am a phone cozy now. Lost, found, and given a job in one day. I have never felt more used. Literally.
+12. [90 chars] Day 47 in the sofa crack: I live with coins and crumbs now. We don't talk about the dryer.
+    First draft shipped in main.ts v1; replaced - too close to the obvious dryer joke.
